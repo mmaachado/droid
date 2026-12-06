@@ -1,6 +1,6 @@
 [versions]
-kotlin = "2.4.21"
-compose = "1.12.2"
+kotlin = "2.5.0"
+compose = "1.13.0"
 serialization = "1.13.0"
 zxing = "3.5.4"
 # The JDK the apps compile against and run on (an LTS).
